@@ -1,0 +1,11 @@
+fastapi[all]
+uvicorn
+python-multipart
+# RAG 科研问答（TF-IDF，纯 Python，无向量库依赖）
+requests
+# --- 以下为 MinerU 工具链（需在含 magic-pdf 的环境中安装，如 conda 环境 mineru）---
+# MinerU / magic-pdf           # 多模态文档解析
+# PDF-Extract-Kit              # 布局/公式/表格模型（doclayout_yolo / YOLOv8 / UniMERNet / TableMaster）
+# 注意：MinerU 部分不通过 pip 安装，按其官方文档在独立 conda 环境中部署。
+# 测试运行需 PyPDF2（仅用于 test_e2e.py 中的基线对比）
+PyPDF2>=3.0.0
